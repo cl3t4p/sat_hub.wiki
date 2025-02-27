@@ -12,7 +12,10 @@ Omega is a parameter that determines the influence of the distance on the weight
 The function used to calculate the proximity analysis. *Default value is `1-(x/r)**o`*
 
 The function can be any mathematical function that takes a single argument and returns a single value.
-`r` is the meter radius, and `o` is the omega value, `x` is the distance between the pixel and the center of the proximity analysis.
+- `r` is the meter radius 
+- `o` is the omega value
+- `x` is the distance between the pixel and the center of the proximity analysis.
+
 Remember that the function should return a value between 0 and 1. as it will be truncated to that range.
 
 ---
