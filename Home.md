@@ -45,14 +45,12 @@ python main.py `
 ```
 
 ## GeoTIFF_Reader
-GeoTIFF reader is a tool to read and visualize GeoTIFF files.
+GeoTIFF reader simple web page to visualize GeoTIFF files.
 
-After running the `python setup_env.py` command, you can run the GeoTIFF reader tool using the following command:
 Usage:
 ```sh
-geotiff_reader <path_to_geotiff_files | path_to_geotiff_file | path_to_directory> 
+Open in any browser the file `geotiff_reader.html`
 ```
-After running the command, go to the browser and open the link `http://127.0.0.1:5000/` to visualize the GeoTIFF file.
 
 
 ## Products
@@ -78,6 +76,8 @@ Optional parameters:
 
 ----
 
+- Landcover (Sentinel-2)
+
 - RGB (Sentinel-2)
     - Optional parameters:
         - `--brightness` is the brightness of the image | default: 2.5
@@ -89,10 +89,11 @@ Optional parameters:
         - `--version` is the version of data v1 (2020) or v2 (2021) | default: 2
         - `--disable_cache` to disable the cache | default: False
 
-- GProx
-
 
 ## GProx
+- Product
+    - 's3_gprox'
+    - 'sentinel_gprox'
 - Required parameters:
     - `--meter_radius` is the radius of the kernel
 - Optional parameters:
@@ -100,10 +101,11 @@ Optional parameters:
 
 ## Local
 - Local_GProx
+    - Default parameters:
+        - `--value_map` is the value map in the form of "value1,weight1 value2,weight2" | default: '1,1'
     - Required parameters:
         - `--path` is the path to the image
         - `--meter_radius` is the radius of the kernel
-        - `--value_to_map` is the value to map | default: 1
 
 -----
 
@@ -128,22 +130,3 @@ Installation of `sat_hub_lib` package on your local machine for development.
     ```
 
 Now you can use the `sat_hub_lib` package in your project.
-
-#### GeoTIFF Reader
-Installation of `GeoTIFF_Reader` package on your local machine.
-
-0. Install the setuptools
-    ```sh
-    pip install setuptools
-    ```
-
-1. Clone the repository:
-    ```sh
-    git clone https://github.com/cl3t4p/sat_hub.git
-    cd libs/base_geotiff_reader
-    ```
-
-2. Install the package:
-    ```sh
-    python setup.py install
-    ```
