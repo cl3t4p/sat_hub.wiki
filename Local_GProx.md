@@ -1,5 +1,5 @@
-# Local_GeoTiff
-The `Local_GeoTiff` product outputs a GeoTIFF image from a local file using the parameters specified.
+# Local_GProx
+The `Local_GProx` product outputs a proximity analysis image from a local GeoTIFF file using the parameters specified.
 
 ## Arguments
 

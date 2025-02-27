@@ -43,7 +43,7 @@ python main.py --help # or click any of the links below for specific product hel
 - [S3_ESAWorldCover](https://github.com/cl3t4p/sat_hub/wiki/S3_ESAWorldCover)
 - [Sentinel_GProx](https://github.com/cl3t4p/sat_hub/wiki/Sentinel_GProx)
 - [S3_GProx](https://github.com/cl3t4p/sat_hub/wiki/S3_GProx)
-- [Local_GEOTiff](https://github.com/cl3t4p/sat_hub/wiki/Local_GEOTiff)
+- [Local_GEOTiff](https://github.com/cl3t4p/sat_hub/wiki/Local_GProx)
 
 ## PackageInstall
 ### Sat Hub Lib [Link](https://github.com/cl3t4p/sat_hub_lib)
