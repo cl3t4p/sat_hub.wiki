@@ -57,8 +57,8 @@ python main.py landcover -id your_client_id -s your_client_secret -sd 2020-06-01
 
 
 
-# S3_EsaWorldCover
-The `S3_EsaWorldCover` product outputs a land cover classification image from ESA World Cover data using the parameters specified.
+# S3_ESAWorldCover
+The `S3_ESAWorldCover` product outputs a land cover classification image from ESA World Cover data using the parameters specified.
 
 PDFs for the ESA World Cover data are available for version 1 (2020) and version 2 (2021).
 - [PDF_V1](https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/docs/WorldCover_PUM_V1.0.pdf)
