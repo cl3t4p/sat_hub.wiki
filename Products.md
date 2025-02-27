@@ -192,3 +192,51 @@ Here is an example of how to use the `S3_GProx` class with the required argument
 ```bash
 python main.py s3_gprox -v 2 --disable_cache -mr 100 --value_map "10,1 30,0.8" -p1 46.1 14.6 -p2 46.2 14.7 -o /path/to/output
 ```
+
+
+# Local_GeoTiff
+The `Local_GeoTiff` product outputs a GeoTIFF image from a local file using the parameters specified.
+
+## Arguments
+
+### Primary Arguments
+- `--point1` and `--point2` are the coordinates of the bounding box.
+- `--output` is the output directory | default: 'output/{type}_*date_time*' where *date_time* is a placeholder for the current date and time
+
+### Local GeoTIFF Arguments
+
+The following arguments are specific to the `Local_GeoTiff` product:
+
+- `-f` or `--input_file`: The path to the local GeoTIFF file.
+
+### GProx Specific Arguments
+
+The following arguments are specific to the `GProx` analysis:
+
+- `-mr` or `--meter_radius`: The meter radius for the proximity analysis.
+- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.*
+
+Value maps are used to assign weights to different values in the proximity analysis.
+
+The values that are not specified will be assigned a weight of 0.
+
+```py
+1,0.5 2,0.8
+
+# Example value map applied to a 3x3
+1,4,0
+2,3,2
+3,2,1
+
+0.5,0,0
+0.8,0,0.8
+0,0.8,0.5
+```
+
+### Example Usage
+
+Here is an example of how to use the `Local_GeoTiff` class with the required arguments:
+
+```bash
+python main.py file_gprox -f /path/to/local/file.tif -mr 100 --value_map "1,0.5 2,0.8" -p1 46.1 14.6 -p2 46.2 14.7 -o /path/to/output
+```
