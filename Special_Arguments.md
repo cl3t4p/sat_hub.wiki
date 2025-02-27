@@ -16,7 +16,12 @@ The function can be any mathematical function that takes a single argument and r
 - `o` is the omega value
 - `x` is the distance between the pixel and the center of the proximity analysis.
 
-Remember that the function should return a value between 0 and 1. as it will be truncated to that range.
+
+The function evaluator uses [SymPy](https://www.sympy.org/en/index.html) to evaluate the function.
+
+Remember SymPy when evaluating the function uses the standard python `math` functions. So you can use any of the functions available in the `math` module.
+
+**Important** that the function should return a value between 0 and 1. as it will be truncated to that range.
 
 ---
 ### `--value_map` : str
