@@ -38,12 +38,12 @@ python main.py --help # or click any of the links below for specific product hel
 
 
 ## Products
-- [RGB](https://github.com/cl3t4p/sat_hub/wiki/products/RGB)
-- [Landcover](https://github.com/cl3t4p/sat_hub/wiki/products/Landcover)
-- [S3_ESAWorldCover](https://github.com/cl3t4p/sat_hub/wiki/products/S3_ESAWorldCover)
-- [Sentinel_GProx](https://github.com/cl3t4p/sat_hub/wiki/products/Sentinel_GProx)
-- [S3_GProx](https://github.com/cl3t4p/sat_hub/wiki/products/S3_GProx)
-- [Local_GEOTiff](https://github.com/cl3t4p/sat_hub/wiki/products/Local_GEOTiff)
+- [RGB](https://github.com/cl3t4p/sat_hub/wiki/RGB)
+- [Landcover](https://github.com/cl3t4p/sat_hub/wiki/Landcover)
+- [S3_ESAWorldCover](https://github.com/cl3t4p/sat_hub/wiki/S3_ESAWorldCover)
+- [Sentinel_GProx](https://github.com/cl3t4p/sat_hub/wiki/Sentinel_GProx)
+- [S3_GProx](https://github.com/cl3t4p/sat_hub/wiki/S3_GProx)
+- [Local_GEOTiff](https://github.com/cl3t4p/sat_hub/wiki/Local_GEOTiff)
 
 ## PackageInstall
 ### Sat Hub Lib [Link](https://github.com/cl3t4p/sat_hub_lib)
