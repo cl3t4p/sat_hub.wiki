@@ -22,12 +22,6 @@ Sat Hub is a Python-based project designed to process and analyze satellite imag
     python setup_env.py
     ```
 
-## How to Use
-
-```sh
-python main.py --help
-```
-
 ## GeoTIFF_Reader
 GeoTIFF reader simple web page to visualize GeoTIFF files.
 
@@ -35,6 +29,13 @@ Usage:
 ```sh
 Open in any browser the file `geotiff_reader.html`
 ```
+
+## How to Use
+
+```sh
+python main.py --help # or click any of the links below for specific product help
+```
+
 
 ## Products
 - [RGB](https://github.com/cl3t4p/sat_hub/wiki/Products#RGB)
