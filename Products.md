@@ -28,9 +28,13 @@ Here is an example of how to use the `RGB` class with the required arguments:
 python main.py rgb -p1 46.1 14.6 -p2 46.2 14.7 --client_id your_client_id --client_secret your_client_secret -sd 2020-06-01 -ed 2020-06-30  --resolution 10  -o /path/to/output
 ```
 # Landcover
+The `Landcover` product outputs a land cover classification image from Sentinel-2 data using the parameters specified in the 
+
 ## Arguments
 
-The `Landcover` product outputs a land cover classification image from Sentinel-2 data using the parameters specified in the 
+### Primary Arguments
+- `--point1` and `--point2` are the coordinates of the bounding box.
+- `--output` is the output directory | default: 'output/{type}_*date_time*' where *date_time* is a placeholder for the current date and time
 
 ### Sentinel Hub Arguments
 
@@ -54,12 +58,16 @@ python main.py landcover -id your_client_id -s your_client_secret -sd 2020-06-01
 
 
 # S3_EsaWorldCover
-## Arguments
 The `S3_EsaWorldCover` product outputs a land cover classification image from ESA World Cover data using the parameters specified.
 
 PDFs for the ESA World Cover data are available for version 1 (2020) and version 2 (2021).
 - [PDF_V1](https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/docs/WorldCover_PUM_V1.0.pdf)
 - [PDF_V2](https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/docs/WorldCover_PUM_V2.0.pdf)
+## Arguments
+### Primary Arguments
+- `--point1` and `--point2` are the coordinates of the bounding box.
+- `--output` is the output directory | default: 'output/{type}_*date_time*' where *date_time* is a placeholder for the current date and time
+
 
 ### S3 ESA World Cover Arguments
 
@@ -81,6 +89,7 @@ python main.py s3_esaworldcover -v 2 --disable_cache -p1 46.1 14.6 -p2 46.2 14.7
 The `Sentinel_GProx` product outputs a proximity analysis image from Sentinel-2 data using the parameters specified.
 ## Arguments
 
+### Primary Arguments
 - `--point1` and `--point2` are the coordinates of the bounding box.
 - `--output` is the output directory | default: 'output/{type}_*date_time*' where *date_time* is a placeholder for the current date and time
 
@@ -139,6 +148,10 @@ PDFs for the ESA World Cover data are available for version 1 (2020) and version
 
 
 ## Arguments
+
+### Primary Arguments
+- `--point1` and `--point2` are the coordinates of the bounding box.
+- `--output` is the output directory | default: 'output/{type}_*date_time*' where *date_time* is a placeholder for the current date and time
 
 
 ### S3 ESA World Cover Arguments
