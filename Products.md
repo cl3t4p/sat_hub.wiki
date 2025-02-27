@@ -109,24 +109,12 @@ The following arguments are common for Sentinel Hub requests and are used across
 The following arguments are specific to the `GProx` analysis:
 
 - `-mr` or `--meter_radius`: The meter radius for the proximity analysis.
-- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.*
+- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.* [MORE INFO](Special_Arguments#--value_map--str)
 
-Value maps are used to assign weights to different values in the proximity analysis.
+- `--omega`: The omega value for the proximity analysis. *Default value is 1.* [MORE INFO](Special_Arguments#--omega--float)
+- `--function`: The function used to calculate the proximity analysis. *Default value is `1-(x/r)**o`* [MORE INFO](Special_Arguments#--function--str)
 
-The values that are not specified will be assigned a weight of 0.
 
-```py
-1,0.5 2,0.8
-
-# Example value map applied to a 3x3
-1,4,0
-2,3,2
-3,2,1
-
-0.5,0,0
-0.8,0,0.8
-0,0.8,0.5
-```
 
 ### Example Usage
 
@@ -166,24 +154,10 @@ The following arguments are specific to the `S3_EsaWorldCover` product:
 The following arguments are specific to the `GProx` analysis:
 
 - `-mr` or `--meter_radius`: The meter radius for the proximity analysis.
-- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.*
+- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.* [MORE INFO](Special_Arguments#--value_map--str)
 
-Value maps are used to assign weights to different values in the proximity analysis.
-
-The values that are not specified will be assigned a weight of 0.
-
-```py
-1,0.5 2,0.8
-
-# Example value map applied to a 3x3
-1,4,0
-2,3,2
-3,2,1
-
-0.5,0,0
-0.8,0,0.8
-0,0.8,0.5
-```
+- `--omega`: The omega value for the proximity analysis. *Default value is 1.* [MORE INFO](Special_Arguments#--omega--float)
+- `--function`: The function used to calculate the proximity analysis. *Default value is `1-(x/r)**o`* [MORE INFO](Special_Arguments#--function--str)
 
 ### Example Usage
 
@@ -208,30 +182,17 @@ The `Local_GeoTiff` product outputs a GeoTIFF image from a local file using the 
 The following arguments are specific to the `Local_GeoTiff` product:
 
 - `-f` or `--input_file`: The path to the local GeoTIFF file.
+- `-res` or `--resolution`: The resolution of the image in meters per pixel.
 
 ### GProx Specific Arguments
 
 The following arguments are specific to the `GProx` analysis:
 
 - `-mr` or `--meter_radius`: The meter radius for the proximity analysis.
-- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.*
+- `--value_map`: A value map in the form of `value1,weight1 value2,weight2`. *Default value is predefined for each product.* [MORE INFO](Special_Arguments#--value_map--str)
 
-Value maps are used to assign weights to different values in the proximity analysis.
-
-The values that are not specified will be assigned a weight of 0.
-
-```py
-1,0.5 2,0.8
-
-# Example value map applied to a 3x3
-1,4,0
-2,3,2
-3,2,1
-
-0.5,0,0
-0.8,0,0.8
-0,0.8,0.5
-```
+- `--omega`: The omega value for the proximity analysis. *Default value is 1.* [MORE INFO](Special_Arguments#--omega--float)
+- `--function`: The function used to calculate the proximity analysis. *Default value is `1-(x/r)**o`* [MORE INFO](Special_Arguments#--function--str)
 
 ### Example Usage
 
