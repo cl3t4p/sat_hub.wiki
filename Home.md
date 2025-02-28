@@ -5,9 +5,9 @@ Sat Hub is a Python-based project designed to process and analyze satellite imag
 ## Table of Contents
 
 - [Installation](#installation)
-- [GeoTIFF_Reader](#geotiff_reader)
+- [GeoTIFF-Reader](#geotiff-reader)
 - [Produtcs](#products)
-- [PackageInstall](#packageinstall)
+- [Package-Install](#package-install)
 
 ## Installation
 
@@ -21,14 +21,6 @@ Sat Hub is a Python-based project designed to process and analyze satellite imag
     ```sh
     python setup_env.py
     ```
-
-## GeoTIFF_Reader
-GeoTIFF reader simple web page to visualize GeoTIFF files.
-
-Usage:
-```sh
-Open in any browser the file `geotiff_reader.html`
-```
 
 ## How to Use
 
@@ -45,6 +37,14 @@ python main.py --help # or click any of the links below for specific product hel
 - [S3_GProx](https://github.com/cl3t4p/sat_hub/wiki/S3_GProx)
 - [Local_GEOTiff](https://github.com/cl3t4p/sat_hub/wiki/Local_GProx)
 
-## PackageInstall
+## GeoTIFF-Reader
+GeoTIFF reader simple web page to visualize GeoTIFF files.
+
+Usage:
+```sh
+Open in any browser the file `geotiff_reader.html`
+```
+
+## Package-Install
 ### Sat Hub Lib 
 Please refer to the [GitHub Link](https://github.com/cl3t4p/sat_hub_lib)
