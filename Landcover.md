@@ -5,7 +5,7 @@ The `Landcover` product outputs a land cover classification image from Sentinel-
 
 ### Primary Arguments
 - `--point1` and `--point2` are the coordinates of the bounding box.
-- `--output` is the output directory | default: 'output/{type}_*date_time*' where *date_time* is a placeholder for the current date and time
+- `--output` is the output directory | default: `output/{type}_*date_time*` where *date_time* is a placeholder for the current date and time
 
 ### Sentinel Hub Arguments
 
