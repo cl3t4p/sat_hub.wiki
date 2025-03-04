@@ -5,7 +5,7 @@ The `Local_GProx` product outputs a proximity analysis image from a local GeoTIF
 
 ### Primary Arguments
 - `--point1` and `--point2` are the coordinates of the bounding box.
-- `--output` is the output file path | default: 'output/{type}_*date_time*.tif' where *date_time* is a placeholder for the current date and time
+- `--output` is the output file path | default: `output/{type}_*date_time*.tif` where `*date_time*` is a placeholder for the current date and time
 
 ### Local GeoTIFF Arguments
 
