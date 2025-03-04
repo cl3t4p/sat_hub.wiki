@@ -7,9 +7,9 @@ The `Landcover` product outputs a land cover classification image from Sentinel-
 
 Modify the following arguments to adjust the land cover classification:
 
-- `--ndwi_threshold`: NDWI threshold | default: `0.2`
-- `--ndvi_grass_min`: NDVI grass minimum | default: `0.3`
-- `--ndvi_trees_min`: NDVI trees minimum | default: `0.6`
+- `--ndwi_threshold`: [NDWI](https://en.wikipedia.org/wiki/Normalized_difference_water_index) threshold | default: `0.2`
+- `--ndvi_grass_min`: [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) grass minimum | default: `0.3`
+- `--ndvi_trees_min`: [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) trees minimum | default: `0.6`
 - `--ndbi_building_min`: NDBI building minimum | default: `0.16`
 
 ### Primary Arguments
