@@ -3,9 +3,21 @@ The `Landcover` product outputs a land cover classification image from Sentinel-
 
 ## Arguments
 
+### Additional Arguments
+
+Modify the following arguments to adjust the land cover classification:
+
+- `--ndwi_threshold`: NDWI threshold | default: `0.2`
+- `--ndvi_grass_min`: NDVI grass minimum | default: `0.3`
+- `--ndvi_trees_min`: NDVI trees minimum | default: `0.6`
+- `--ndbi_building_min`: NDBI building minimum | default: `0.16`
+
 ### Primary Arguments
 - `--point1` and `--point2` are the coordinates of the bounding box.
 - `--output` is the output directory | default: `output/{type}_*date_time*` where `*date_time*` is a placeholder for the current date and time
+
+
+
 
 ### Sentinel Hub Arguments
 
