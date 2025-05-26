@@ -42,5 +42,5 @@ The following arguments are specific to the `GProx` analysis:
 Here is an example of how to use the `S3_GProx` class with the required arguments:
 
 ```bash
-python main.py s3_gprox -v 2 --disable_cache -mr 100 --value_map "10,1 30,0.8" -p1 46.1 14.6 -p2 46.2 14.7 -o /path/to/output
+python main.py -p1 46.1 14.6 -p2 46.2 14.7 s3_gprox -v 2 --disable_cache -mr 100 --value_map "10,1 30,0.8"  -o /path/to/output
 ```
