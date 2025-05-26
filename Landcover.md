@@ -35,5 +35,5 @@ The following arguments are common for Sentinel Hub requests and are used across
 Here is an example of how to use the `Landcover` class with the required arguments:
 
 ```bash
-python main.py landcover -id your_client_id -s your_client_secret -sd 2020-06-01 -ed 2020-06-30 --cloud_coverage 10 --resolution 10 -p1 46.1 14.6 -p2 46.2 14.7 -o /path/to/output.tif
+python main.py -p1 46.1 14.6 -p2 46.2 14.7 landcover -id your_client_id -s your_client_secret -sd 2020-06-01 -ed 2020-06-30 --cloud_coverage 10 --resolution 10 -o /path/to/output.tif
 ```
