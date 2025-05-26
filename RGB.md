@@ -25,5 +25,5 @@ The following arguments are common for Sentinel Hub requests and are used across
 Here is an example of how to use the `RGB` class with the required arguments:
 
 ```bash
-python main.py rgb -p1 46.1 14.6 -p2 46.2 14.7 --client_id your_client_id --client_secret your_client_secret -sd 2020-06-01 -ed 2020-06-30  --resolution 10  -o /path/to/output
+python main.py -p1 46.1 14.6 -p2 46.2 14.7 rgb --client_id your_client_id --client_secret your_client_secret -sd 2020-06-01 -ed 2020-06-30  --resolution 10  -o /path/to/output
 ```
