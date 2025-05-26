@@ -29,5 +29,5 @@ The following arguments are specific to the `GProx` analysis:
 Here is an example of how to use the `Local_GeoTiff` class with the required arguments:
 
 ```bash
-python main.py file_gprox -f /path/to/local/file.tif -mr 100 --value_map "1,0.5 2,0.8" -p1 46.1 14.6 -p2 46.2 14.7 -o /path/to/output
+python main.py -p1 46.1 14.6 -p2 46.2 14.7 file_gprox -f /path/to/local/file.tif --value_map "1,0.5 2,0.8" -mr 100  -res 20 20 -o /path/to/output 
 ```
