@@ -20,5 +20,5 @@ The following arguments are specific to the `S3_EsaWorldCover` product:
 Here is an example of how to use the `S3_EsaWorldCover` class with the required arguments:
 
 ```bash
-python main.py s3_esaworldcover -v 2 --disable_cache -p1 46.1 14.6 -p2 46.2 14.7 -o /path/to/output.tif
+python main.py -p1 46.1 14.6 -p2 46.2 14.7 s3_esaworldcover -v 2 --disable_cache  -o /path/to/output.tif
 ```
